@@ -1,0 +1,2 @@
+here we implemented the ability to save and load graphs, and to run algorithm on them such as finding the shortest path, find a relatively short path that goes between a list of targets, and if a graph has strong connection between all nodes.
+More information can be found in the readme.
