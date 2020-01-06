@@ -1,1 +1,1 @@
-in this class we can drag the graph, and run all the algorithm that are on Graph_Algo on it, while it updates real time using the StdDraw action handling. more info can be found on Wiki.
+in this class we can drwa the graph, and run all the algorithm that are on Graph_Algo on it, while it updates real time using the StdDraw action handling. more info can be found on Wiki.
